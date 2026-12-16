@@ -4,11 +4,11 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && vite build",
+    "dev": "node initiate && vite",
+    "build": "node initiate && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "start": "node init && serve -s dist -p 3600"
+    "start": "node initiate && serve -s dist -p 3600"
   },
   "dependencies": {
     "@fortawesome/free-solid-svg-icons": "^7.0.1",
